@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mos Eisley Cantina · Tatooine's busiest watering hole</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="menu.css" />
   </head>
   <body class="min-h-screen bg-slate-950 text-slate-100 antialiased">
     <div class="bg-linear-to-br from-slate-950 via-violet-950/40 to-amber-950/30">
@@ -23,6 +24,7 @@
         </nav>
       </header>
       <main class="max-w-4xl mx-auto mt-20 px-6 pb-4">
+        <!-- Hero -->
         <section class="flex flex-col md:flex-row items-center gap-12">
           <div class="md:w-1/2">
             <p class="mb-5 text-violet-300">
@@ -53,6 +55,7 @@
           </figure>
         </section>
 
+        <!-- Features section -->
         <section id="features" aria-labelledby="features-title" class="mx-auto max-w-6xl px-6 py-20">
           <div class="text-center mb-12">
             <p class="text-sm font-semibold uppercase tracking-widest text-amber-300">What you find inside</p>
@@ -98,6 +101,20 @@
             </article>
           </div>
         </section>
+
+        <!-- Menu section -->
+        <div class="px-6 pb-20">
+          <section id="menu" class="menu" aria-labelledby="menu-title">
+            <h2 id="menu-title">Tonight's menu</h2>
+            <ul class="menu-list">
+              <li class="menu-item"><span>Blue milk</span><span class="price">2 credits</span></li>
+              <li class="menu-item"><span>Jawa juice</span><span class="price">4 credits</span></li>
+              <li class="menu-item"><span>Tatooine sunset</span><span class="price">7 credits</span></li>
+              <li class="menu-item"><span>Corellian ale</span><span class="price">6 credits</span></li>
+            </ul>
+            <p class="menu-note">Prices in Republic credits. <a href="#reserve">Book a booth</a> to skip the queue.</p>
+          </section>
+        </div>
       </main>
     </div>
   </body>
